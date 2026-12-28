@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">自动记账</string>
+    <string name="notif_label">自动记账 · 支付通知监听</string>
+    <string name="a11y_label">自动记账 · 支付页面识别</string>
+    <string name="a11y_desc">仅在你打开微信、支付宝、抖音的支付/收款结果页面时读取屏幕上的文字，用于提取金额和商户。所有数据只保存在本机，不会上传。</string>
+</resources>
